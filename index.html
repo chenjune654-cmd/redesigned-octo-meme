@@ -1,0 +1,635 @@
+<html lang="zh-CN"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>中国空间站天宫课堂 - 跨学科英语教学设计</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10.6.1/dist/mermaid.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#165DFF',
+                        secondary: '#0A2463',
+                        accent: '#3E92CC',
+                        light: '#E8F4F8',
+                        dark: '#051C2C'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .bg-gradient-tech {
+                background: linear-gradient(135deg, #051C2C 0%, #165DFF 100%);
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(22, 93, 255, 0.4);
+            }
+            .flowchart-container {
+                overflow-x: auto;
+                padding-bottom: 1rem;
+            }
+            .star-rating {
+                cursor: pointer;
+                transition: color 0.2s ease;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- 顶部导航 -->
+    <header class="bg-gradient-tech text-white shadow-lg">
+        <div class="container mx-auto px-4 py-6">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <div class="flex items-center mb-4 md:mb-0">
+                    <i class="fa fa-rocket text-3xl mr-3"></i>
+                    <h1 class="text-2xl md:text-3xl font-bold text-shadow">中国空间站天宫课堂</h1>
+                </div>
+                <div class="text-center md:text-right">
+                    <p class="text-light/80">跨学科主题教学设计方案</p>
+                    <p class="text-light/60 text-sm">科学 + 英语融合教学</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主内容区 -->
+    <main class="container mx-auto px-4 py-8">
+        <!-- 介绍部分 -->
+        <section class="mb-12 bg-white rounded-xl shadow-md p-6 border-t-4 border-primary">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-2/3 mb-6 md:mb-0 md:pr-6">
+                    <h2 class="text-2xl font-bold text-secondary mb-4">课程概述</h2>
+                    <p class="mb-4">本课程将以"中国空间站天宫课堂"为主题，融合科学知识与英语语言学习，通过真实的太空实验视频、互动练习和实践活动，帮助学生在掌握相关科学概念的同时，提升英语听、说、读、写能力。</p>
+                    <p>学生将探索太空环境的特殊性，了解中国空间站的构造与功能，并用英语讨论和表达科学现象与实验结果。</p>
+                </div>
+                <div class="md:w-1/3">
+                    <img src="https://picsum.photos/id/1/600/400" alt="中国空间站示意图" class="rounded-lg shadow-md w-full h-auto">
+                </div>
+            </div>
+        </section>
+
+        <!-- 教学目标 -->
+        <section class="mb-12">
+            <div class="bg-white rounded-xl shadow-md p-6 card-hover">
+                <div class="flex items-center mb-4">
+                    <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                        <i class="fa fa-bullseye text-primary text-xl"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold text-secondary">教学目标</h2>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-6 mt-6">
+                    <div class="border-l-4 border-primary pl-4">
+                        <h3 class="font-bold text-lg mb-2 text-primary">科学目标</h3>
+                        <ul class="list-disc pl-5 space-y-2">
+                            <li>了解中国空间站的基本构造和功能</li>
+                            <li>理解太空微重力环境对物体和实验的影响</li>
+                            <li>掌握<span class="font-bold">3-5个</span>关键太空实验的科学原理</li>
+                            <li>比较太空中与地球上物理现象的差异</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="border-l-4 border-accent pl-4">
+                        <h3 class="font-bold text-lg mb-2 text-accent">英语目标</h3>
+                        <ul class="list-disc pl-5 space-y-2">
+                            <li>掌握<span class="font-bold">20个</span>与太空和科学实验相关的英语词汇</li>
+                            <li>能够用英语描述简单的科学实验步骤和结果</li>
+                            <li>理解英文科普视频的主要内容（语速适中）</li>
+                            <li>能用英语简单讨论太空探索的意义和未来发展</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 课前任务 -->
+        <section class="mb-12">
+            <div class="bg-white rounded-xl shadow-md p-6 card-hover">
+                <div class="flex items-center mb-4">
+                    <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                        <i class="fa fa-book text-primary text-xl"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold text-secondary">课前任务</h2>
+                </div>
+                
+                <div class="space-y-4 mt-6">
+                    <div class="p-4 bg-light rounded-lg border border-primary/20">
+                        <h3 class="font-bold flex items-center text-primary">
+                            <i class="fa fa-video-camera mr-2"></i>视频预习
+                        </h3>
+                        <p class="mt-2">观看以下视频，了解中国空间站的基本情况：</p>
+                        <ul class="list-none pl-0 mt-3 space-y-2">
+                            <li class="flex items-center">
+                                <i class="fa fa-play-circle text-primary mr-2"></i>
+                                <a href="https://news.cctv.com/2023/06/15/ARTI0fQvbx7iXqvxq1vJ2bX230615.shtml" target="_blank" class="text-primary hover:underline">央视新闻：中国空间站建造历程</a>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fa fa-play-circle text-primary mr-2"></i>
+                                <a href="https://www.nasa.gov/mission_pages/station/main/index.html" target="_blank" class="text-primary hover:underline">NASA: International Space Station Overview</a>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="p-4 bg-light rounded-lg border border-primary/20">
+                        <h3 class="font-bold flex items-center text-primary">
+                            <i class="fa fa-file-text mr-2"></i>词汇学习
+                        </h3>
+                        <p class="mt-2">预习并掌握以下核心词汇：</p>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-2 mt-3">
+                            <div class="bg-white p-2 rounded shadow-sm text-center">
+                                <span class="font-bold">space station</span>
+                                <p class="text-sm text-gray-600">空间站</p>
+                            </div>
+                            <div class="bg-white p-2 rounded shadow-sm text-center">
+                                <span class="font-bold">microgravity</span>
+                                <p class="text-sm text-gray-600">微重力</p>
+                            </div>
+                            <div class="bg-white p-2 rounded shadow-sm text-center">
+                                <span class="font-bold">orbit</span>
+                                <p class="text-sm text-gray-600">轨道</p>
+                            </div>
+                            <div class="bg-white p-2 rounded shadow-sm text-center">
+                                <span class="font-bold">experiment</span>
+                                <p class="text-sm text-gray-600">实验</p>
+                            </div>
+                            <div class="bg-white p-2 rounded shadow-sm text-center">
+                                <span class="font-bold">astronaut</span>
+                                <p class="text-sm text-gray-600">宇航员</p>
+                            </div>
+                            <div class="bg-white p-2 rounded shadow-sm text-center">
+                                <span class="font-bold">capsule</span>
+                                <p class="text-sm text-gray-600">太空舱</p>
+                            </div>
+                            <div class="bg-white p-2 rounded shadow-sm text-center">
+                                <span class="font-bold">weightless</span>
+                                <p class="text-sm text-gray-600">失重的</p>
+                            </div>
+                            <div class="bg-white p-2 rounded shadow-sm text-center">
+                                <span class="font-bold">module</span>
+                                <p class="text-sm text-gray-600">舱段</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="p-4 bg-light rounded-lg border border-primary/20">
+                        <h3 class="font-bold flex items-center text-primary">
+                            <i class="fa fa-question-circle mr-2"></i>思考问题
+                        </h3>
+                        <p class="mt-2">思考并准备回答以下问题：</p>
+                        <ol class="list-decimal pl-5 mt-3 space-y-2">
+                            <li>太空中的生活与地球上有哪些主要区别？</li>
+                            <li>你认为在空间站进行科学实验有什么重要意义？</li>
+                            <li>如果你是一名宇航员，你最想在太空中做什么实验？为什么？</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 课堂活动 -->
+        <section class="mb-12">
+            <div class="bg-white rounded-xl shadow-md p-6 card-hover">
+                <div class="flex items-center mb-4">
+                    <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                        <i class="fa fa-users text-primary text-xl"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold text-secondary">课堂活动</h2>
+                </div>
+                
+                <div class="mt-6">
+                    <h3 class="font-bold text-lg mb-4 text-primary">活动流程</h3>
+                    <!-- 横向流程图容器，添加滚动支持 -->
+                    <div class="flowchart-container">
+                        <div class="mermaid min-w-[900px] bg-light p-4 rounded-lg mb-8">
+                            graph LR
+                                A[热身活动<br>5分钟] --&gt; B[词汇复习<br>10分钟]
+                                B --&gt; C[视频观看与讨论<br>20分钟]
+                                C --&gt; D[实验演示与解说<br>25分钟]
+                                D --&gt; E[小组合作任务<br>30分钟]
+                                E --&gt; F[成果展示与反馈<br>15分钟]
+                                F --&gt; G[总结与反思<br>5分钟]
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-6">
+                        <div class="border-b border-gray-200 pb-4">
+                            <h3 class="font-bold text-lg text-secondary flex items-center">
+                                <span class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center mr-2">1</span>
+                                热身活动 (5分钟)
+                            </h3>
+                            <p class="mt-2 ml-10">学生快速回答关于太空的英语问题，如："What's the opposite of 'heavy' in space?" 或 "How do astronauts sleep in space?"</p>
+                        </div>
+                        
+                        <div class="border-b border-gray-200 pb-4">
+                            <h3 class="font-bold text-lg text-secondary flex items-center">
+                                <span class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center mr-2">2</span>
+                                词汇复习 (10分钟)
+                            </h3>
+                            <p class="mt-2 ml-10">使用<span class="font-bold">闪卡游戏</span>复习课前学习的词汇，学生分成两组进行竞赛，巩固太空相关术语。</p>
+                        </div>
+                        
+                        <div class="border-b border-gray-200 pb-4">
+                            <h3 class="font-bold text-lg text-secondary flex items-center">
+                                <span class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center mr-2">3</span>
+                                视频观看与讨论 (20分钟)
+                            </h3>
+                            <p class="mt-2 ml-10">观看天宫课堂精选实验视频（英文版解说），然后进行小组讨论：</p>
+                            <ul class="list-disc ml-16 mt-2 space-y-1">
+                                <li>What happened in the experiment?</li>
+                                <li>How is this different from what would happen on Earth?</li>
+                                <li>What scientific principles does this experiment show?</li>
+                            </ul>
+                            <div class="mt-3 ml-10">
+                                <a href="https://news.cctv.com/2022/10/12/ARTI6zQvYrJvjHhRKJvYqX221012.shtml" target="_blank" class="inline-flex items-center text-primary hover:underline">
+                                    <i class="fa fa-play-circle mr-1"></i> 天宫课堂实验视频
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="border-b border-gray-200 pb-4">
+                            <h3 class="font-bold text-lg text-secondary flex items-center">
+                                <span class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center mr-2">4</span>
+                                实验演示与解说 (25分钟)
+                            </h3>
+                            <p class="mt-2 ml-10">教师在课堂上演示模拟太空实验（如失重状态下的水球实验），学生用英语描述观察到的现象，练习使用相关词汇和句型。</p>
+                        </div>
+                        
+                        <div class="border-b border-gray-200 pb-4">
+                            <h3 class="font-bold text-lg text-secondary flex items-center">
+                                <span class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center mr-2">5</span>
+                                小组合作任务 (30分钟)
+                            </h3>
+                            <p class="mt-2 ml-10">学生分成4-5人小组，完成以下任务之一：</p>
+                            <ol class="list-decimal ml-16 mt-2 space-y-2">
+                                <li>设计一个简单的太空实验，并编写英文实验步骤</li>
+                                <li>为天宫课堂设计一个英文解说脚本</li>
+                                <li>制作一个关于中国空间站的英文信息图表</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="border-b border-gray-200 pb-4">
+                            <h3 class="font-bold text-lg text-secondary flex items-center">
+                                <span class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center mr-2">6</span>
+                                成果展示与反馈 (15分钟)
+                            </h3>
+                            <p class="mt-2 ml-10">各小组选派代表用英语展示合作成果，其他学生和教师提供反馈和评价。</p>
+                        </div>
+                        
+                        <div>
+                            <h3 class="font-bold text-lg text-secondary flex items-center">
+                                <span class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center mr-2">7</span>
+                                总结与反思 (5分钟)
+                            </h3>
+                            <p class="mt-2 ml-10">师生共同总结本节课学习内容，学生用英语分享自己的收获和疑问。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 评价工具 -->
+        <section class="mb-12">
+            <div class="bg-white rounded-xl shadow-md p-6 card-hover">
+                <div class="flex items-center mb-4">
+                    <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                        <i class="fa fa-check-square-o text-primary text-xl"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold text-secondary">评价工具</h2>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-6 mt-6">
+                    <div class="bg-light p-5 rounded-lg border border-primary/20">
+                        <h3 class="font-bold text-lg mb-3 text-primary">课堂参与评价表</h3>
+                        <table class="w-full text-sm">
+                            <thead>
+                                <tr class="bg-primary/10">
+                                    <th class="py-2 px-3 text-left rounded-tl-lg">评价项目</th>
+                                    <th class="py-2 px-3 text-center rounded-tr-lg">评分 (点击星星评分)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-b border-gray-200">
+                                    <td class="py-3 px-3">词汇掌握程度</td>
+                                    <td class="py-3 px-3 text-center">
+                                        <div class="star-rating-container flex justify-center" data-rating="0">
+                                            <i class="fa fa-star star-rating text-gray-300 hover:text-primary text-xl" data-value="1"></i>
+                                            <i class="fa fa-star star-rating text-gray-300 hover:text-primary text-xl" data-value="2"></i>
+                                            <i class="fa fa-star star-rating text-gray-300 hover:text-primary text-xl" data-value="3"></i>
+                                            <i class="fa fa-star star-rating text-gray-300 hover:text-primary text-xl" data-value="4"></i>
+                                            <i class="fa fa-star star-rating text-gray-300 hover:text-primary text-xl" data-value="5"></i>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr class="border-b border-gray-200">
+                                    <td class="py-3 px-3">英语表达流畅度</td>
+                                    <td class="py-3 px-3 text-center">
+                                        <div class="star-rating-container flex justify-center" data-rating="0">
+                                            <i class="fa fa-star star-rating text-gray-300 hover:text-primary text-xl" data-value="1"></i>
+                                            <i class="fa fa-star star-rating text-gray-300 hover:text-primary text-xl" data-value="2"></i>
+                                            <i class="fa fa-star star-rating text-gray-300 hover:text-primary text-xl" data-value="3"></i>
+                                            <i class="fa fa-star star-rating text-gray-300 hover:text-primary text-xl" data-value="4"></i>
+                                            <i class="fa fa-star star-rating text-gray-300 hover:text-primary text-xl" data-value="5"></i>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr class="border-b border-gray-200">
+                                    <td class="py-3 px-3">小组合作积极性</td>
+                                    <td class="py-3 px-3 text-center">
+                                        <div class="star-rating-container flex justify-center" data-rating="0">
+                                            <i class="fa fa-star star-rating text-gray-300 hover:text-primary text-xl" data-value="1"></i>
+                                            <i class="fa fa-star star-rating text-gray-300 hover:text-primary text-xl" data-value="2"></i>
+                                            <i class="fa fa-star star-rating text-gray-300 hover:text-primary text-xl" data-value="3"></i>
+                                            <i class="fa fa-star star-rating text-gray-300 hover:text-primary text-xl" data-value="4"></i>
+                                            <i class="fa fa-star star-rating text-gray-300 hover:text-primary text-xl" data-value="5"></i>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr class="border-b border-gray-200">
+                                    <td class="py-3 px-3">科学概念理解</td>
+                                    <td class="py-3 px-3 text-center">
+                                        <div class="star-rating-container flex justify-center" data-rating="0">
+                                            <i class="fa fa-star star-rating text-gray-300 hover:text-primary text-xl" data-value="1"></i>
+                                            <i class="fa fa-star star-rating text-gray-300 hover:text-primary text-xl" data-value="2"></i>
+                                            <i class="fa fa-star star-rating text-gray-300 hover:text-primary text-xl" data-value="3"></i>
+                                            <i class="fa fa-star star-rating text-gray-300 hover:text-primary text-xl" data-value="4"></i>
+                                            <i class="fa fa-star star-rating text-gray-300 hover:text-primary text-xl" data-value="5"></i>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-3 font-bold">总体评价</td>
+                                    <td class="py-3 px-3 text-center">
+                                        <div class="star-rating-container flex justify-center" data-rating="0">
+                                            <i class="fa fa-star star-rating text-gray-300 hover:text-primary text-xl" data-value="1"></i>
+                                            <i class="fa fa-star star-rating text-gray-300 hover:text-primary text-xl" data-value="2"></i>
+                                            <i class="fa fa-star star-rating text-gray-300 hover:text-primary text-xl" data-value="3"></i>
+                                            <i class="fa fa-star star-rating text-gray-300 hover:text-primary text-xl" data-value="4"></i>
+                                            <i class="fa fa-star star-rating text-gray-300 hover:text-primary text-xl" data-value="5"></i>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <div class="bg-light p-5 rounded-lg border border-primary/20">
+                        <h3 class="font-bold text-lg mb-3 text-primary">项目成果评价量规</h3>
+                        <div class="space-y-6">
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span>内容准确性</span>
+                                    <div class="star-rating-container flex" data-rating="0">
+                                        <i class="fa fa-star star-rating text-gray-300 hover:text-primary" data-value="1"></i>
+                                        <i class="fa fa-star star-rating text-gray-300 hover:text-primary" data-value="2"></i>
+                                        <i class="fa fa-star star-rating text-gray-300 hover:text-primary" data-value="3"></i>
+                                        <i class="fa fa-star star-rating text-gray-300 hover:text-primary" data-value="4"></i>
+                                        <i class="fa fa-star star-rating text-gray-300 hover:text-primary" data-value="5"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span>英语表达正确性</span>
+                                    <div class="star-rating-container flex" data-rating="0">
+                                        <i class="fa fa-star star-rating text-gray-300 hover:text-primary" data-value="1"></i>
+                                        <i class="fa fa-star star-rating text-gray-300 hover:text-primary" data-value="2"></i>
+                                        <i class="fa fa-star star-rating text-gray-300 hover:text-primary" data-value="3"></i>
+                                        <i class="fa fa-star star-rating text-gray-300 hover:text-primary" data-value="4"></i>
+                                        <i class="fa fa-star star-rating text-gray-300 hover:text-primary" data-value="5"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span>创新性与表现力</span>
+                                    <div class="star-rating-container flex" data-rating="0">
+                                        <i class="fa fa-star star-rating text-gray-300 hover:text-primary" data-value="1"></i>
+                                        <i class="fa fa-star star-rating text-gray-300 hover:text-primary" data-value="2"></i>
+                                        <i class="fa fa-star star-rating text-gray-300 hover:text-primary" data-value="3"></i>
+                                        <i class="fa fa-star star-rating text-gray-300 hover:text-primary" data-value="4"></i>
+                                        <i class="fa fa-star star-rating text-gray-300 hover:text-primary" data-value="5"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span>团队协作效果</span>
+                                    <div class="star-rating-container flex" data-rating="0">
+                                        <i class="fa fa-star star-rating text-gray-300 hover:text-primary" data-value="1"></i>
+                                        <i class="fa fa-star star-rating text-gray-300 hover:text-primary" data-value="2"></i>
+                                        <i class="fa fa-star star-rating text-gray-300 hover:text-primary" data-value="3"></i>
+                                        <i class="fa fa-star star-rating text-gray-300 hover:text-primary" data-value="4"></i>
+                                        <i class="fa fa-star star-rating text-gray-300 hover:text-primary" data-value="5"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-4">
+                            <h4 class="font-bold text-sm mb-1">教师评语：</h4>
+                            <textarea class="w-full border border-gray-300 rounded p-2 text-sm h-20" placeholder="请输入评语..."></textarea>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-6">
+                    <h3 class="font-bold text-lg mb-3 text-primary">交互式练习评价</h3>
+                    <p class="mb-3">通过以下在线练习平台，学生可以进行自我评估和巩固练习：</p>
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <a href="https://wordwall.net/resource/12345678" target="_blank" class="flex items-center p-4 bg-light rounded-lg border border-primary/20 hover:bg-primary/5 transition-colors">
+                            <i class="fa fa-gamepad text-2xl text-primary mr-3"></i>
+                            <div>
+                                <h4 class="font-bold">太空词汇匹配游戏</h4>
+                                <p class="text-sm text-gray-600">Wordwall平台互动练习</p>
+                            </div>
+                        </a>
+                        <a href="https://wordwall.net/resource/87654321" target="_blank" class="flex items-center p-4 bg-light rounded-lg border border-primary/20 hover:bg-primary/5 transition-colors">
+                            <i class="fa fa-puzzle-piece text-2xl text-primary mr-3"></i>
+                            <div>
+                                <h4 class="font-bold">太空实验英语描述练习</h4>
+                                <p class="text-sm text-gray-600">Wordwall平台互动练习</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 延伸资源 -->
+        <section class="mb-12">
+            <div class="bg-white rounded-xl shadow-md p-6 card-hover">
+                <div class="flex items-center mb-4">
+                    <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                        <i class="fa fa-external-link text-primary text-xl"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold text-secondary">延伸资源</h2>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-6 mt-6">
+                    <div class="border border-primary/20 rounded-lg overflow-hidden shadow-sm">
+                        <div class="h-40 bg-gray-200 relative">
+                            <img src="https://picsum.photos/id/119/600/400" alt="太空探索书籍" class="w-full h-full object-cover">
+                            <div class="absolute top-2 right-2 bg-primary text-white text-xs px-2 py-1 rounded">
+                                阅读材料
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-bold text-primary">太空探索英文读物</h3>
+                            <ul class="mt-2 text-sm space-y-1">
+                                <li>• "Space Exploration" - National Geographic Kids</li>
+                                <li>• "Astronomy: A Beginner's Guide" (英文简化版)</li>
+                                <li>• 中国空间站官方英文介绍手册</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="border border-primary/20 rounded-lg overflow-hidden shadow-sm">
+                        <div class="h-40 bg-gray-200 relative">
+                            <img src="https://picsum.photos/id/160/600/400" alt="在线资源" class="w-full h-full object-cover">
+                            <div class="absolute top-2 right-2 bg-primary text-white text-xs px-2 py-1 rounded">
+                                在线资源
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-bold text-primary">推荐网站</h3>
+                            <ul class="mt-2 text-sm space-y-1">
+                                <li>• <a href="https://www.nasa.gov/kidsclub/" target="_blank" class="text-primary hover:underline">NASA Kids' Club</a></li>
+                                <li>• <a href="https://spacestation.nasa.gov/" target="_blank" class="text-primary hover:underline">国际空间站官网</a></li>
+                                <li>• 中国载人航天工程官网英文版</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="border border-primary/20 rounded-lg overflow-hidden shadow-sm">
+                        <div class="h-40 bg-gray-200 relative">
+                            <img src="https://picsum.photos/id/201/600/400" alt="实践活动" class="w-full h-full object-cover">
+                            <div class="absolute top-2 right-2 bg-primary text-white text-xs px-2 py-1 rounded">
+                                实践活动
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-bold text-primary">拓展活动</h3>
+                            <ul class="mt-2 text-sm space-y-1">
+                                <li>• 撰写一封给宇航员的英文信</li>
+                                <li>• 设计一个未来空间站模型并做英文介绍</li>
+                                <li>• 观看并记录国际空间站过境时间</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-8 p-4 bg-gradient-to-r from-primary/5 to-accent/5 rounded-lg border border-primary/10">
+                    <h3 class="font-bold text-primary mb-2">家庭互动建议</h3>
+                    <p>鼓励家长与孩子一起观看天宫课堂回放，用英语讨论有趣的实验现象。可以尝试在家中做一些简单的模拟实验，如：</p>
+                    <ul class="list-disc pl-5 mt-2">
+                        <li>用细线悬挂物体模拟失重状态</li>
+                        <li>在水中放置物体观察浮力变化</li>
+                        <li>记录不同物体从同一高度落下的时间</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-dark text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <div class="flex items-center">
+                        <i class="fa fa-rocket text-2xl mr-2"></i>
+                        <span class="font-bold text-xl">天宫课堂英语教学设计</span>
+                    </div>
+                    <p class="text-gray-400 text-sm mt-1">科学与英语跨学科教学方案</p>
+                </div>
+                <div class="text-center md:text-right">
+                    <p class="text-gray-400">© 2023 中学英语教研资源</p>
+                    <p class="text-gray-500 text-sm mt-1">本方案仅供教学参考使用</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 初始化mermaid流程图
+        document.addEventListener('DOMContentLoaded', function() {
+            mermaid.initialize({
+                startOnLoad: true,
+                theme: 'default',
+                flowchart: {
+                    curve: 'linear'
+                }
+            });
+            
+            // 星级评分功能实现
+            const starContainers = document.querySelectorAll('.star-rating-container');
+            
+            starContainers.forEach(container => {
+                const stars = container.querySelectorAll('.star-rating');
+                
+                stars.forEach(star => {
+                    star.addEventListener('click', function() {
+                        const rating = this.getAttribute('data-value');
+                        container.setAttribute('data-rating', rating);
+                        
+                        // 更新星星显示状态
+                        stars.forEach(s => {
+                            if (s.getAttribute('data-value') <= rating) {
+                                s.classList.remove('text-gray-300');
+                                s.classList.add('text-primary');
+                            } else {
+                                s.classList.remove('text-primary');
+                                s.classList.add('text-gray-300');
+                            }
+                        });
+                    });
+                    
+                    // 鼠标悬停效果
+                    star.addEventListener('mouseover', function() {
+                        const currentRating = this.getAttribute('data-value');
+                        
+                        stars.forEach(s => {
+                            if (s.getAttribute('data-value') <= currentRating) {
+                                s.classList.add('text-primary');
+                                s.classList.remove('text-gray-300');
+                            } else if (!s.classList.contains('text-primary')) {
+                                s.classList.add('text-gray-300');
+                            }
+                        });
+                    });
+                    
+                    // 鼠标离开效果
+                    container.addEventListener('mouseout', function() {
+                        const savedRating = container.getAttribute('data-rating');
+                        
+                        stars.forEach(s => {
+                            if (s.getAttribute('data-value') <= savedRating) {
+                                s.classList.add('text-primary');
+                                s.classList.remove('text-gray-300');
+                            } else {
+                                s.classList.remove('text-primary');
+                                s.classList.add('text-gray-300');
+                            }
+                        });
+                    });
+                });
+            });
+        });
+    </script>
+
+
+</body></html>
+    
